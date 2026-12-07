@@ -14,40 +14,55 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.00
   subtype: lunarLanderFree
-  lastShownTimestamp: 1754680265
+  lastShownTimestamp: 1796664514
   lastUpdateResponse:
     version: 1.00
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1754764621
+  checkedLastUpdateTimestamp: 1796664514
   lastQOTDResponse:
-    questionId: 209
-    questionText: Can Color ever be null?
-    answerA: Yes, always
-    answerB: No
-    answerC: Yes, as Nullable
+    questionId: 365
+    questionText: 'What is the possible error in this code:
+
+      <p>tickTimer +=
+      Time.deltaTime;</p>
+
+      <p>if (tickTimer &gt;= TICK_TIMER_MAX) {</p>
+
+      <p>&nbsp;
+      &nbsp; tickTimer -= TICK_TIMER_MAX;</p>
+
+      <p>&nbsp; &nbsp; tick++;</p>
+
+      <p>&nbsp;
+      &nbsp; OnTickEvent(this, EventArgs.Empty);</p>
+
+      <p>}</p>'
+    answerA: None
+    answerB: NullReferenceException
+    answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1754764621
+  lastQotdTimestamp: 1796664514
   lastDynamicHeaderResponse:
-    topImageUrl: https://codemonkeyexternal.blob.core.windows.net/external/Misc/summer2025CodeMonkeyBundle.png
-    topText: All my Courses (and Games) in one Bundle! DEEP DISCOUNT ONLY THIS SUMMER!
-    topLink: summer2025bundle
-    bottomText: Get my Code Monkey Toolkit and make games BETTER and FASTER! 50%
-      OFF right now!
-    bottomLink: toolkit
-  lastDynamicHeaderTimestamp: 1754764621
+    topImageUrl: https://codemonkeyexternal.blob.core.windows.net/external/Misc/codeMonkeyEndOfSummerBundleOct26.png
+    topText: Back for a limited time until the END OF SUMMER, 80% OFF all my Courses
+      and Games!
+    topLink: summerbundle
+    bottomText: FREE Game Dev Insights every week straight to your inbox!
+    bottomLink: gamedevreport
+  lastDynamicHeaderTimestamp: 1796664514
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1754764621
+  websiteLatestMessageTimestamp: 1796664514
   websiteLatestVideos:
     videos:
-    - youTubeId: 7xz5Xh4E_B0
-      title: I NEED your HELP!
-    - youTubeId: y-w3vnh_f4Q
-      title: Are Old Tutorials OBSOLETE?
-    - youTubeId: DaKW4kqFlao
-      title: How to LEARN new Skills on HARD MODE!
-    - youTubeId: ubBS7vTQlVo
-      title: Cooking is HARDER than Programming!
-  websiteLatestVideosTimestamp: 1754764621
+    - youTubeId: HneWznyXsSo
+      title: The SECRET to making AWESOME Games with AI!
+    - youTubeId: 9ssyQx2jz5M
+      title: Steam Marketing EXPERT on how to find SUCCESS in 2027!
+    - youTubeId: uxMTXmWcF48
+      title: Why AI Skills are a GAME CHANGER for your Assets!
+    - youTubeId: XX99tMlUcZw
+      title: My thoughts on AI Game Dev and the future of this channel.
+  websiteLatestVideosTimestamp: 1796664514
