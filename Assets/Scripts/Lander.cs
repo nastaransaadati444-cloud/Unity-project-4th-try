@@ -53,7 +53,11 @@ public class Lander : MonoBehaviour
         //giving the rigidbody2D a new position
         landerRigidbody2D.position = new Vector2 (currentPos.x, clampedY);
 
-
+        //removing the "rocket effect" 
+        if(currentPos.y >= maxY && landerRigidbody2D.linearVelocity.y > 0)
+        {
+            landerRigidbody2D.linearVelocity = new Vector2(landerRigidbody2D.linearVelocity.x, 0);
+        }
 
     }
 
