@@ -1,10 +1,18 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+
 public class Lander : MonoBehaviour
 {
+
     //defining the gameobject
     private Rigidbody2D landerRigidbody2D;
+
+
+    //this is the Y-axis the player can't get out of
+    [Header("Y-axis borders")]
+    public float minY = -10f;
+    public float maxY = 14f; 
 
 
     //just runs once, is independent from frame rate. my frame rate is around 20 to 30fps
@@ -15,12 +23,14 @@ public class Lander : MonoBehaviour
 
     private void FixedUpdate()
     {
+
+        //the force of going up
         if (Keyboard.current.upArrowKey.isPressed)
         {
             float force = 700f;
             landerRigidbody2D.AddForce(force * transform.up * Time.deltaTime);
         }
-
+        //the turque, no force to go right and left
         if (Keyboard.current.leftArrowKey.isPressed)
         {
             float TurnSpeed = +100;
@@ -32,6 +42,23 @@ public class Lander : MonoBehaviour
             float turnspeed = -100;
             landerRigidbody2D.AddTorque(turnspeed * Time.deltaTime);
         }
+
+
+        //getting the current position of the lander 
+        Vector2 currentPos = landerRigidbody2D.position; 
+
+        //the y-axis borders 
+        float clampedY = Mathf.Clamp(currentPos.y, minY, maxY);
+
+        //giving the rigidbody2D a new position
+        landerRigidbody2D.position = new Vector2 (currentPos.x, clampedY);
+
+        //removing the "rocket effect" 
+        if(currentPos.y >= maxY && landerRigidbody2D.linearVelocity.y > 0)
+        {
+            landerRigidbody2D.linearVelocity = new Vector2(landerRigidbody2D.linearVelocity.x, 0);
+        }
+
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
